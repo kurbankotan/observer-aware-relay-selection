@@ -29,7 +29,7 @@ Share of 401 pairs of RIPE Atlas anchors for which one foreign jurisdiction or a
 | `tlr_prototype.ipynb` | Prototype of three-lock rekeying, exposure model, Figures 1–5, Tables 2, 3, A1 and A2. Runs in under a minute; a network is needed only to install missing packages. Saved with its outputs. |
 | `relay_selection.ipynb` | Relay-selection study on inferred and measured paths, Figures 6–9, Tables 4 and 5. Downloads its inputs; the reported run took about 25 minutes on Google Colab. Saved without outputs. |
 | `results_2026-12-25/` | Outputs of the run reported in the paper (Google Colab, 25 December 2026). `data_manifest.json` lists the dataset versions and the RIPE Atlas time windows. |
-| `reported_numbers.py` | Recomputes from `results_2026-12-25/` the path-selection numbers given in the text, including the paired differences and their 95% intervals. |
+| `reported_numbers.py` | Recomputes from `results_2026-12-25/` the relay-selection numbers given in the text, including the paired differences and their 95% intervals. |
 | `requirements.txt` | Python packages of both notebooks. |
 | `CITATION.cff`, `LICENSE` | Citation data and the license of the code. |
 
@@ -41,7 +41,7 @@ TLR stands for three-lock rekeying. Result files whose names begin with `oaps_` 
 
 - **Check the numbers in the paper:** `python reported_numbers.py` (Python 3.9 or later, NumPy, pandas; no network).
 - **Repeat the prototype and model analyses:** run all cells of `tlr_prototype.ipynb`.
-- **Repeat the relay-selection study with current data:** run all cells of `relay_selection.ipynb`, for example on Google Colab. It downloads newer datasets and new measurement windows, so its measured-path results will differ from those in the paper.
+- **Repeat the relay-selection study with current data:** run all cells of `relay_selection.ipynb`, for example on Google Colab ([open it there](https://colab.research.google.com/github/kurbankotan/observer-aware-relay-selection/blob/main/relay_selection.ipynb)). It downloads newer datasets and new measurement windows, so its measured-path results will differ from those in the paper.
 
 The prototype ran on Python 3.13 with the package versions in `requirements.txt`. `relay_selection.ipynb` also needs a C compiler (gcc, present on Colab).
 
@@ -93,5 +93,5 @@ ML-KEM and ML-DSA here are pure-Python implementations for research. Do not use 
 
 ## Contact
 
-- Muhammet Sena Kotan, Department of Computer Science and Engineering, University of Applied Sciences (HTW Berlin), Berlin, Germany, [ORCID 0009-0004-3782-9282](https://orcid.org/0009-0004-3782-9282)
+- Muhammet Sena Kotan, HTW Berlin – University of Applied Sciences, Berlin, Germany, [ORCID 0009-0004-3782-9282](https://orcid.org/0009-0004-3782-9282)
 - Kurban Kotan (corresponding author), Department of Artificial Intelligence and Machine Learning, Manisa Celal Bayar University, Manisa, Turkey, kurban.kotan@cbu.edu.tr, [ORCID 0000-0002-6660-0565](https://orcid.org/0000-0002-6660-0565)

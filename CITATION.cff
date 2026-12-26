@@ -6,7 +6,7 @@ version: 1.0.0
 authors:
   - family-names: Kotan
     given-names: Muhammet Sena
-    affiliation: "University of Applied Sciences (HTW Berlin), Berlin, Germany"
+    affiliation: "HTW Berlin – University of Applied Sciences, Berlin, Germany"
     orcid: "https://orcid.org/0009-0004-3782-9282"
   - family-names: Kotan
     given-names: Kurban
@@ -26,6 +26,7 @@ keywords:
   - secret sharing
   - key management
 license: MIT
+repository-code: "https://github.com/kurbankotan/observer-aware-relay-selection"
 preferred-citation:
   type: unpublished
   title: "Observer-Aware Relay Selection for Multipath Rekeying against Harvest-Now, Decrypt-Later Attacks"
@@ -33,7 +34,7 @@ preferred-citation:
   authors:
     - family-names: Kotan
       given-names: Muhammet Sena
-      affiliation: "University of Applied Sciences (HTW Berlin), Berlin, Germany"
+      affiliation: "HTW Berlin – University of Applied Sciences, Berlin, Germany"
       orcid: "https://orcid.org/0009-0004-3782-9282"
     - family-names: Kotan
       given-names: Kurban
