@@ -1,0 +1,9 @@
+# Versions used for the prototype (Python 3.13). The notebooks install missing packages themselves.
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+cryptography==50.0.1
+kyber-py==1.2.0
+dilithium-py==1.5.1
+mrtparse            # relay_selection.ipynb: reads the RouteViews routing table
+jupyter

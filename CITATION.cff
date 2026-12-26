@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper.
+title: 'Code and data for "Observer-Aware Relay Selection for Multipath Rekeying against Harvest-Now, Decrypt-Later Attacks"'
+type: software
+version: 1.0.0
+authors:
+  - family-names: Kotan
+    given-names: Muhammet Sena
+    affiliation: "University of Applied Sciences (HTW Berlin), Berlin, Germany"
+    orcid: "https://orcid.org/0009-0004-3782-9282"
+  - family-names: Kotan
+    given-names: Kurban
+    affiliation: "Manisa Celal Bayar University, Manisa, Turkey"
+    email: kurban.kotan@cbu.edu.tr
+    orcid: "https://orcid.org/0000-0002-6660-0565"
+abstract: >-
+  An observer-aware rule for choosing the relays that carry secret-shared key
+  refreshes, a study of the rule on inferred and measured AS-level paths, a
+  prototype of three-lock rekeying (TLR), and the outputs of the run reported in
+  the paper.
+keywords:
+  - relay selection
+  - multipath routing
+  - Internet measurement
+  - post-quantum security
+  - secret sharing
+  - key management
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Observer-Aware Relay Selection for Multipath Rekeying against Harvest-Now, Decrypt-Later Attacks"
+  year: 2026
+  authors:
+    - family-names: Kotan
+      given-names: Muhammet Sena
+      affiliation: "University of Applied Sciences (HTW Berlin), Berlin, Germany"
+      orcid: "https://orcid.org/0009-0004-3782-9282"
+    - family-names: Kotan
+      given-names: Kurban
+      affiliation: "Manisa Celal Bayar University, Manisa, Turkey"
+      email: kurban.kotan@cbu.edu.tr
+      orcid: "https://orcid.org/0000-0002-6660-0565"

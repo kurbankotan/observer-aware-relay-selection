@@ -1,0 +1,122 @@
+role,asn,country,anchor,name
+source,3188,TR,tr-bni-as3188.anchors.atlas.ripe.net,Alastyr Telekomunikasyon
+source,25145,TR,tr-ist-as25145.anchors.atlas.ripe.net,Teknotel Telekom
+source,42216,TR,tr-ist-as42216.anchors.atlas.ripe.net,Netviser Bilisim Teknolojileri / internetsahibi
+source,43391,TR,tr-izm-as43391.anchors.atlas.ripe.net,Netdirekt A.S.
+source,48292,TR,tr-ist-as48292.anchors.atlas.ripe.net,intibu
+source,48678,TR,tr-btz-as48678.anchors.atlas.ripe.net,PENDC
+source,202536,TR,tr-kfz-as202536.anchors.atlas.ripe.net,Isim Kayit Bilisim
+source,205961,TR,tr-ist-as205961.anchors.atlas.ripe.net,
+source,208972,TR,tr-ist-as208972.anchors.atlas.ripe.net,GIBIRNET
+source,213274,TR,tr-kya-as213274.anchors.atlas.ripe.net,VERINOMI
+source,213301,TR,tr-ist-as213301.anchors.atlas.ripe.net,SURVIVOR
+destination,553,DE,de-fwn-as553-client.anchors.atlas.ripe.net,BelWü
+destination,680,DE,de-drs-as680-client.anchors.atlas.ripe.net,DFN Deutsches Forschungsnetz e.V.
+destination,1101,NL,nl-ams-as1101.anchors.atlas.ripe.net,Not SURF Net
+destination,1103,NL,nl-hag-as1103-client.anchors.atlas.ripe.net,SURF
+destination,786,GB,uk-did-as786.anchors.atlas.ripe.net,Janet
+destination,5459,GB,uk-lon-as5459.anchors.atlas.ripe.net,LINX Route Collectors
+destination,1942,FR,fr-gnb-as1942-client.anchors.atlas.ripe.net,
+destination,2094,FR,fr-evr-as2094.anchors.atlas.ripe.net,"Renater, Telecom & Management Sud Paris"
+destination,5602,IT,it-mil-as5602-client.anchors.atlas.ripe.net,Retelit S.p.A. (formerly KPNQwest Italia)
+destination,8816,IT,it-mil-as8816.anchors.atlas.ripe.net,Metrolink
+destination,6750,ES,es-mad-as6750.anchors.atlas.ripe.net,"Soluciones Dinamicas de la Red, S.L."
+destination,8637,ES,es-mad-as8637.anchors.atlas.ripe.net,SpainWISP
+destination,1257,SE,se-lpi-as1257-client.anchors.atlas.ripe.net,TELE2
+destination,8473,SE,se-mma-as8473.anchors.atlas.ripe.net,Bahnhof
+destination,5617,PL,pl-ieg-as5617-client.anchors.atlas.ripe.net,Orange Polska - TPNET
+destination,8308,PL,pl-wrs-as8308.anchors.atlas.ripe.net,NASK
+destination,6799,GR,gr-ath-as6799.anchors.atlas.ripe.net,OTEnet
+destination,15544,GR,gr-ath-as15544.anchors.atlas.ripe.net,DATAWAYS S.A.
+destination,8866,BG,bg-sof-as8866-2.anchors.atlas.ripe.net,Vivacom Bulgaria EAD
+destination,31287,BG,bg-sof-as31287.anchors.atlas.ripe.net,IPACCT
+destination,8985,RU,ru-mow-as8985.anchors.atlas.ripe.net,MSK-IX Services
+destination,20764,RU,ru-mow-as20764.anchors.atlas.ripe.net,RASCOM
+destination,34170,AZ,az-bak-as34170.anchors.atlas.ripe.net,Aztelekom
+destination,16,US,us-jbk-as16.anchors.atlas.ripe.net,
+destination,32,US,us-pao-as32.anchors.atlas.ripe.net,
+destination,239,CA,ca-tor-as239.anchors.atlas.ripe.net,University of Toronto
+destination,852,CA,ca-mtr-as852.anchors.atlas.ripe.net,TELUS Communications
+destination,19200,BR,br-poa-as19200.anchors.atlas.ripe.net,UFRGS
+destination,22548,BR,br-sao-as22548.anchors.atlas.ripe.net,NIC.BR
+destination,9829,IN,in-gaw-as9829-client.anchors.atlas.ripe.net,National Internet Backbone India
+destination,45117,IN,in-maa-as45117.anchors.atlas.ripe.net,Ishan Netsol
+destination,2497,JP,jp-tyo-as2497.anchors.atlas.ripe.net,Internet Initiative Japan
+destination,2523,JP,jp-uky-as2523.anchors.atlas.ripe.net,JSPS 163rd Committee on Internet Technology
+destination,24482,SG,sg-sin-as24482.anchors.atlas.ripe.net,SG.GS
+destination,37989,SG,sg-sin-as37989.anchors.atlas.ripe.net,DCS1
+destination,1221,AU,au-mel-as1221.anchors.atlas.ripe.net,Telstra Corporation Ltd
+destination,4608,AU,au-bne-as4608.anchors.atlas.ripe.net,APNIC
+destination,2018,ZA,za-pry-as2018-client.anchors.atlas.ripe.net,Tertiary Education and Research Network of South Africa
+destination,32437,ZA,za-dur-as32437.anchors.atlas.ripe.net,Edge Connect
+relay,2857,DE,de-mai-as2857.anchors.atlas.ripe.net,Johannes Gutenberg-Universitaet Mainz
+relay,3320,DE,de-ber-as3320-client.anchors.atlas.ripe.net,Deutsche Telekom
+relay,1140,NL,nl-arn-as1140.anchors.atlas.ripe.net,SIDN - Stichting Internet Domeinregistratie Nederland
+relay,3333,NL,nl-ams-as3333-3.anchors.atlas.ripe.net,RIPE NCC
+relay,5607,GB,uk-lon-as5607.anchors.atlas.ripe.net,Sky Broadband
+relay,20596,GB,uk-lon-as20596.anchors.atlas.ripe.net,Future Publishing
+relay,2200,FR,fr-bes-as2200-client.anchors.atlas.ripe.net,RENATER
+relay,2486,FR,fr-par-as2486.anchors.atlas.ripe.net,AFNIC (DNS Unicast)
+relay,12779,IT,it-trn-as12779.anchors.atlas.ripe.net,IT.Gate
+relay,16004,IT,it-mil-as16004.anchors.atlas.ripe.net,MIX-IT Services
+relay,13041,ES,es-bcn-as13041.anchors.atlas.ripe.net,CSUC
+relay,15699,ES,es-acl-as15699.anchors.atlas.ripe.net,ADAM
+relay,62416,PT,pt-lis-as62416.anchors.atlas.ripe.net,SAMPLING LINE-SERVICOS E INTERNET
+relay,212073,PT,pt-lis-as212073.anchors.atlas.ripe.net,Netureza
+relay,1213,IE,ie-dub-as1213.anchors.atlas.ripe.net,Asiera
+relay,42953,IE,ie-ork-as42953.anchors.atlas.ripe.net,
+relay,2611,BE,be-anr-as2611-client.anchors.atlas.ripe.net,BELNET
+relay,8368,BE,be-dgb-as8368.anchors.atlas.ripe.net,DSTNY
+relay,559,CH,ch-qnc-as559.anchors.atlas.ripe.net,SWITCH
+relay,2613,CH,ch-lau-as2613.anchors.atlas.ripe.net,Will van Gulik
+relay,1111,AT,at-klu-as1111.anchors.atlas.ripe.net,Universitaet Klagenfurt
+relay,1120,AT,at-vie-as1120.anchors.atlas.ripe.net,Vienna Internet eXchange & ACOnet services
+relay,12552,SE,se-sto-as12552.anchors.atlas.ripe.net,GlobalConnect AS12552
+relay,39351,SE,se-mma-as39351.anchors.atlas.ripe.net,31173 Services
+relay,29695,NO,no-boo-as29695-client.anchors.atlas.ripe.net,Lyse Tele AS
+relay,35132,NO,no-fde-as35132.anchors.atlas.ripe.net,Enivest
+relay,719,FI,fi-tmp-as719.anchors.atlas.ripe.net,Elisa Finland
+relay,1741,FI,fi-kaj-as1741.anchors.atlas.ripe.net,CSC/Funet
+relay,3292,DK,dk-hjb-as3292.anchors.atlas.ripe.net,TDC A/S
+relay,39642,DK,dk-kol-as39642.anchors.atlas.ripe.net,Sinal
+relay,20555,PL,pl-waw-as20555.anchors.atlas.ripe.net,WIT Academy
+relay,24577,PL,pl-ole-as24577.anchors.atlas.ripe.net,Onefone
+relay,2852,CZ,cz-brq-as2852-client.anchors.atlas.ripe.net,CESNET
+relay,6881,CZ,cz-prg-as6881.anchors.atlas.ripe.net,"NIX.CZ, z.s.p.o."
+relay,41494,RO,ro-buh-as41494.anchors.atlas.ripe.net,Asociația Interlan
+relay,44024,RO,ro-dts-as44024.anchors.atlas.ripe.net,Radu Draghici
+relay,42295,BG,bg-sof-as42295.anchors.atlas.ripe.net,TBISS
+relay,47872,BG,bg-sof-as47872.anchors.atlas.ripe.net,Sofia Connect
+relay,56457,GR,gr-ath-as56457.anchors.atlas.ripe.net,FASTPATH
+relay,199081,GR,gr-skg-as199081.anchors.atlas.ripe.net,Lancom
+relay,12303,HU,hu-bud-as12303.anchors.atlas.ripe.net,.hu Domain Registry
+relay,3326,UA,ua-dnk-as3326.anchors.atlas.ripe.net,Datagroup
+relay,6768,UA,ua-iev-as6768.anchors.atlas.ripe.net,EUROTELE-PLUS
+relay,29114,RU,ru-ivo-as29114.anchors.atlas.ripe.net,
+relay,44050,RU,ru-led-as44050.anchors.atlas.ripe.net,PIN
+relay,15802,AE,ae-dxb-as15802.anchors.atlas.ripe.net,du
+relay,57187,AE,ae-dxb-as57187.anchors.atlas.ripe.net,datamena
+relay,47794,SA,sa-ruh-as47794.anchors.atlas.ripe.net,Etihad Atheeb Telecom
+relay,50999,SA,sa-mak-as50999.anchors.atlas.ripe.net,King Abdullah University of Science and Technology
+relay,136308,IN,in-mai-as136308.anchors.atlas.ripe.net,Deenet Networks AS136308
+relay,138800,IN,in-sxr-as138800.anchors.atlas.ripe.net,PEER NETWORKS
+relay,38001,SG,sg-sin-as38001.anchors.atlas.ripe.net,NewMedia Express Pte Ltd
+relay,132337,SG,sg-sin-as132337.anchors.atlas.ripe.net,Axclusive
+relay,38649,JP,jp-tyo-as38649.anchors.atlas.ripe.net,UEC-EXP
+relay,45679,JP,jp-osa-as45679.anchors.atlas.ripe.net,TOMOCHA.NET
+relay,1659,TW,tw-chw-as1659-client.anchors.atlas.ripe.net,Taiwan Academic Network(TANet)
+relay,9923,TW,tw-tpe-as9923.anchors.atlas.ripe.net,"Simple Information, Inc."
+relay,4826,AU,au-bne-as4826.anchors.atlas.ripe.net,Vocus Communications
+relay,7575,AU,au-cbr-as7575.anchors.atlas.ripe.net,AARNet
+relay,24324,NZ,nz-wlg-as24324.anchors.atlas.ripe.net,Kordia
+relay,38064,NZ,nz-akl-as38064.anchors.atlas.ripe.net,NZ TLD Anycast Cloud B
+relay,267,US,us-sfj-as267.anchors.atlas.ripe.net,Nether.Net
+relay,1003,US,us-nky-as1003.anchors.atlas.ripe.net,andrewnet
+relay,1403,CA,ca-lon-as1403.anchors.atlas.ripe.net,EBOX
+relay,11358,CA,ca-tor-as11358.anchors.atlas.ripe.net,Tennant Software
+relay,52863,BR,br-sao-as52863.anchors.atlas.ripe.net,UPX
+relay,53046,BR,br-pgz-as53046.anchors.atlas.ripe.net,Universidade Estadual de Ponta Grossa
+relay,37105,ZA,za-cpt-as37105.anchors.atlas.ripe.net,rain Networks
+relay,37199,ZA,za-cpt-as37199.anchors.atlas.ripe.net,Vanilla
+relay,37578,KE,ke-nbo-as37578.anchors.atlas.ripe.net,KIXP - Nairobi Management Network
+relay,207113,KE,ke-mer-as207113.anchors.atlas.ripe.net,Wofbit Networks

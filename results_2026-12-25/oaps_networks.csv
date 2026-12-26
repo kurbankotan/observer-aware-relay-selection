@@ -1,0 +1,121 @@
+role,country,asn,organisation,peeringdb_name,size
+source,TR,47524,Turksat Uydu Haberlesme Kablo TV ve Isletme A.S.,TURKSAT,485376.0
+source,TR,34296,Millenicom Telekomunikasyon Hizmetleri Anonim Sirketi,MILLENI.COM,52992.0
+source,TR,208972,GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI,GIBIRNET,38528.0
+destination,DE,3209,Vodafone GmbH,Vodafone Germany,15356544.0
+destination,DE,8881,1&1 Versatel GmbH,1&1 Versatel Deutschland,2456960.0
+destination,NL,33915,Vodafone Libertel B.V.,Vodafone Libertel B.V.,12032768.0
+destination,NL,50266,Odido Netherlands B.V.,Odido,2397184.0
+destination,GB,5089,Virgin Media Limited,Virgin Media,23032576.0
+destination,GB,13285,Telecomms Remainco Limited,PlatformX Communications,7725056.0
+destination,FR,3215,Orange S.A.,Orange France,20195328.0
+destination,FR,15557,Societe Francaise Du Radiotelephone - SFR SA,SFR Group,15829760.0
+destination,IT,12874,Fastweb SpA,Fastweb,7365376.0
+destination,IT,210278,Sky Italia srl,Sky Italia AS210278,590848.0
+destination,ES,3352,TELEFONICA DE ESPANA S.A.U.,Telefonica de España,10465792.0
+destination,ES,12430,VODAFONE ESPANA S.A.U.,Vodafone España,4579328.0
+destination,SE,1257,Tele2 Sverige AB,TELE2,7496704.0
+destination,SE,8434,Telenor Sverige AB,Telenor Sweden,2646016.0
+destination,PL,5617,Orange Polska Spolka Akcyjna,Orange Polska - TPNET,8445184.0
+destination,PL,9141,P4 Sp. z o.o.,P4 PLAY Network,1645056.0
+destination,GR,6799,Ote SA (Hellenic Telecommunications Organisation),OTEnet,3923456.0
+destination,GR,3329,Vodafone-panafon Hellenic Telecommunications Company SA,VODAFONE-PANAFON HELLENIC TELECOMMUNICATIONS COMPANY SA,2503424.0
+destination,BG,13124,A1 Bulgaria EAD,A1 Bulgaria AS13124,362496.0
+destination,BG,29687,Geodim Ltd.,Geodim,89344.0
+destination,RU,8402,"PJSC ""Vimpelcom""",Corbina Telecom,2988032.0
+destination,RU,8359,MTS PJSC,Mobile TeleSystems PJSC,1933824.0
+destination,AZ,39232,Uninet LLC,Uninet (Azerbaijan),184320.0
+destination,AZ,39397,Metronet LLC,Metronet LLC,19456.0
+destination,US,7922,"Comcast Cable Communications, LLC",Comcast,68338176.0
+destination,US,22773,"Cox Communications, LLC",Cox Communications,25187968.0
+destination,CA,6327,Shaw Communications,Shaw Cablesystems,13504768.0
+destination,CA,812,Rogers Communications Canada Inc.,Rogers Cable,10266240.0
+destination,BR,28573,Claro NXT Telecomunicacoes Ltda,Claro S.A. (NET),10112000.0
+destination,BR,28220,ALARES INTERNET S/A,Alares Internet,581888.0
+destination,IN,55836,Reliance Jio Infocomm Limited,Reliance Jio Infocomm NLD Network,7822080.0
+destination,IN,17488,HATHWAY CABLE AND DATACOM LIMITED,Hathway IP Over Cable Internet,1019392.0
+destination,JP,9824,"JCOM Co., Ltd.",JCOM,10446848.0
+destination,JP,9605,"NTT DOCOMO, INC.",NTT DOCOMO,3042816.0
+destination,SG,4773,M1 LIMITED,M1 Limited,756736.0
+destination,SG,17547,M1 NET LTD,M1 Net Ltd,427264.0
+destination,AU,4804,SingTel Optus Pty Ltd,Optus Internet,9272832.0
+destination,AU,4739,iiNet Limited,iiNet,2885888.0
+destination,ZA,37457,Telkom SA Ltd.,Telkom Internet,3094016.0
+destination,ZA,20011,Dimension Data,"NTT DATA, Broadband, South Africa",1411840.0
+relay,IT,2594,CSI Piemonte,CSI Piemonte,87040.0
+relay,JP,4694,IDC Frontier Inc.,IDC Frontier Inc.,1923072.0
+relay,AT,5385,Russmedia IT GmbH,Russmedia IT,67840.0
+relay,AT,5404,conova communications GmbH,conova communications,22272.0
+relay,BR,7162,Universo Online S.A.,Scala Data Centers (Upstream AS),505088.0
+relay,TW,7483,"Skycloud Computing co., Ltd.",Skycloud Computing,7168.0
+relay,JP,7671,NTT SmartConnect Corporation,NTT SmartConnect,457728.0
+relay,PL,12824,home.pl sp. z o.o.,home.pl S.A.,409600.0
+relay,FR,12876,Scaleway SAS,Scaleway,631040.0
+relay,NO,13243,Tieto Norway AS,Vivicta AS,56832.0
+relay,FR,13273,Alter Way SAS,Alter Way - OPS,54528.0
+relay,PL,15967,Nazwa.pl Sp.z.o.o.,Nazwa.pl,180224.0
+relay,ES,16371,"acens Technologies, S.L.",Acens Technologies,184320.0
+relay,IN,18229,Pioneer Elabs Ltd.,CtrlS Datacenters,130304.0
+relay,NL,20857,Signet B.V.,TransIP BV,177408.0
+relay,GB,20860,IOMART CLOUD SERVICES LIMITED,iomart,418304.0
+relay,NO,21171,Schibsted Media AS,Schibsted ASA,69632.0
+relay,PT,24768,ALMOUROLTEC SERVICOS DE INFORMATICA E INTERNET LDA,ALMOUROLTEC SERVICOS DE INFORMATICA E INTERNET,42752.0
+relay,DE,24940,Hetzner Online GmbH,Hetzner Online,3466624.0
+relay,CZ,24971,MasterDC s.r.o.,MasterDC,58880.0
+relay,TR,25145,Teknotel Telekomunikasyon Sanayi Ve Ticaret A.S.,Teknotel Telekom,17152.0
+relay,RO,25198,INTERKVM HOST SRL,ZetServers,50432.0
+relay,GB,25369,Hydra Communications Ltd,Hydra Communications Ltd (EU),144896.0
+relay,CA,25820,IT7 Networks Inc,IT7 Networks,420736.0
+relay,BR,27715,Locaweb Serviços de Internet S/A,Locaweb S.A.,696320.0
+relay,BE,28747,Easyhost BVBA,Easyhost,39168.0
+relay,RU,29182,JSC IOT,JSC IOT,151296.0
+relay,CH,29222,Infomaniak Network SA,Infomaniak Network SA,127232.0
+relay,FI,29243,Domainkeskus Oy,MMD Networks Oy,7168.0
+relay,DK,30736,Asergo Holding ApS,ASERGO,16384.0
+relay,IT,31034,Aruba S.p.A.,Aruba,285952.0
+relay,BG,31083,Telepoint Ltd,Telepoint,17152.0
+relay,CA,32613,Leaseweb Canada Inc.,Leaseweb Canada,276280.8888888889
+relay,BE,34762,Combell NV,Combell,91392.0
+relay,US,36351,IBM Cloud,"SoftLayer Technologies, Inc. (an IBM Company)",3772416.0
+relay,US,36352,HostPapa,ColoCrossing,1112704.0
+relay,ZA,36943,1 GRID (PTY) LTD,1-grid.com,140032.0
+relay,ZA,37153,Xneelo (Pty) Ltd,xneelo (Formerly Hetzner SA),215808.0
+relay,KE,37684,Angani Limited,Angani,5888.0
+relay,AU,38719,Dreamscape Networks PTY LTD,Dreamscape Networks,64512.0
+relay,IE,39122,Blacknight Internet Solutions Limited,Blacknight Internet Solutions,27648.0
+relay,RO,39287,Materialism s.r.l.,ab stract,17408.0
+relay,CZ,39392,SH.cz s.r.o.,SH.cz,32512.0
+relay,HU,41075,ATW Internet Kft.,ATW Internet Kft.,30720.0
+relay,TR,42910,PremierDC Veri Merkezi Anonim Sirketi,PremierDC Veri Merkezi A.S. - Istanbul,20736.0
+relay,ES,44051,Fornex Hosting S.L.,Fornex Hosting - Germany,22784.0
+relay,BG,44901,Belcloud LTD,BelCloud Ltd.,19456.0
+relay,NZ,45179,SiteTech Solutions Limited,SiteHost,14592.0
+relay,NZ,45459,Solarix Networks Limited,Umbrellar Auckland DC,11008.0
+relay,HK,45753,Netsec Limited,Simcentric Solutions Limited,166912.0
+relay,KR,45974,NHNCLOUD,NHN Cloud,136192.0
+relay,SA,47344,Rabigh Refining & Petrochemical PJSC,Hyves,2048.0
+relay,RU,47764,LLC VK,Mail.Ru Group,169216.0
+relay,IE,48305,Noraina Ltd,Noraina,5120.0
+relay,DK,48854,team.blue Denmark A/S,team.blue Denmark A/S,52992.0
+relay,AE,49813,Innova Solutions FZ LLC,Innova Distribution LLC,10112.0
+relay,UA,56485,TheHost LLC,TheHost,17664.0
+relay,HK,59371,Dimension Network & Communication Limited,Dimension Network,108032.0
+relay,NL,60781,LeaseWeb Netherlands B.V.,LeaseWeb Netherlands / AMS-01,425375.2888888889
+relay,CH,61098,Akenes SA,Akenes SA,40192.0
+relay,DE,61157,PlusServer GmbH,Plusserver GmbH,369408.0
+relay,PT,62416,"SAMPLING LINE-SERVICOS E INTERNET, LDA",SAMPLING LINE-SERVICOS E INTERNET,2304.0
+relay,AU,133159,Mammoth Media Pty Ltd,Mammoth Media,27136.0
+relay,IN,133296,Web Werks India Pvt. Ltd.,Web Werks DataCenter,66048.0
+relay,KR,135120,PROJECT ELIV,PROJECT ELIV,38912.0
+relay,TW,141742,Magna Hosting Ltd,MAGNA HOSTING,1792.0
+relay,SG,141995,Contabo Asia Private Limited,Contabo Asia,79872.0
+relay,SG,150436,Byteplus Pte. Ltd.,Byteplus Pte. Ltd.,504064.0
+relay,HU,197248,Dravanet Co Ltd.,Dravanet,33792.0
+relay,IL,200742,Isam Awadallah trading as 3samnet,3samnet,1536.0
+relay,GR,202042,Skroutz Internet Services S.A.,Skroutz Internet Services S.A.,1792.0
+relay,FI,202053,UpCloud Ltd,UpCloud,99072.0
+relay,SA,202105,Al wafai International For Communication and Information Technology LLC,Wafai Net,14848.0
+relay,UA,204384,"LLC ""OTT UKRAINE""",OTT UKRAINE,67840.0
+relay,AE,208800,G42 CLOUD TECHNOLOGY L.L.C.,G42 Cloud Technology,6144.0
+relay,GR,209150,TH.PAPAMICHAIL VAINAS - G.PSALTAKIS G.P,Pointer,2048.0
+relay,KE,329583,Simplux Solutions Limited,Simplux Solutions,3072.0

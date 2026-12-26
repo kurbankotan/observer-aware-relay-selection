@@ -1,0 +1,99 @@
+{
+ "mode": "real",
+ "retrieved_utc": "2026-12-25 10:07",
+ "as_relationships": "20261201.as-rel2.txt.bz2",
+ "as_organizations": "20261201.as-org2info.txt.gz",
+ "prefix2as": "routeviews-rv2-20261223-1200.pfx2as.gz",
+ "peeringdb": "API snapshot 20261225",
+ "routeviews_rib": "route-views2 rib.20261225.1000.bz2",
+ "ripe_atlas": "RIPE Atlas anchoring mesh; evaluation 2026-12-25 09:43 to 2026-12-25 10:13 UTC; 1 d earlier 2026-12-24 09:43 to 2026-12-24 10:13 UTC; 7 d earlier 2026-12-18 09:43 to 2026-12-18 10:13 UTC; 14 d earlier 2026-12-11 09:43 to 2026-12-11 10:13 UTC; 30 d earlier 2026-11-25 09:43 to 2026-11-25 10:13 UTC",
+ "ripe_atlas_counts": {
+  "anchors_listed": 1872,
+  "anchors_connected": 1049,
+  "mesh_traceroute_measurements": 1138,
+  "anchors_with_mesh_and_as_in_graph": 1036,
+  "anchors_in_home_country": 829,
+  "sources": 11,
+  "destinations": 39,
+  "destination_countries": 20,
+  "relays": 71,
+  "relay_countries": 36,
+  "evaluation_window": {
+   "traceroutes": 3979,
+   "usable": 3833,
+   "not_usable": {
+    "AS loop": 112,
+    "target not reached": 28,
+    "hop in two ASes": 6
+   },
+   "ases_outside_graph_removed": 0
+  },
+  "planning_windows": {
+   "1d": {
+    "traceroutes": 3979,
+    "usable": 3826,
+    "not_usable": {
+     "AS loop": 112,
+     "target not reached": 31,
+     "hop in two ASes": 10
+    },
+    "ases_outside_graph_removed": 0
+   },
+   "7d": {
+    "traceroutes": 3929,
+    "usable": 3780,
+    "not_usable": {
+     "target not reached": 30,
+     "AS loop": 112,
+     "hop in two ASes": 7
+    },
+    "ases_outside_graph_removed": 0
+   },
+   "14d": {
+    "traceroutes": 3929,
+    "usable": 3749,
+    "not_usable": {
+     "AS loop": 117,
+     "hop in two ASes": 24,
+     "target not reached": 39
+    },
+    "ases_outside_graph_removed": 0
+   },
+   "30d": {
+    "traceroutes": 3929,
+    "usable": 3779,
+    "not_usable": {
+     "target not reached": 30,
+     "AS loop": 108,
+     "hop in two ASes": 12
+    },
+    "ases_outside_graph_removed": 0
+   }
+  },
+  "stability": {
+   "1d": {
+    "paths_in_both": 3813,
+    "as_path_unchanged": 0.935746131654865,
+    "transit_countries_unchanged": 0.9669551534225019
+   },
+   "7d": {
+    "paths_in_both": 3761,
+    "as_path_unchanged": 0.9024195692634938,
+    "transit_countries_unchanged": 0.9433661260303111
+   },
+   "14d": {
+    "paths_in_both": 3731,
+    "as_path_unchanged": 0.8804610024122219,
+    "transit_countries_unchanged": 0.9214687751273117
+   },
+   "30d": {
+    "paths_in_both": 3757,
+    "as_path_unchanged": 0.7806760713335108,
+    "transit_countries_unchanged": 0.8413627894596752
+   }
+  },
+  "pairs_left_out": {
+   "no measured direct path in every window": 28
+  }
+ }
+}
